@@ -16,6 +16,10 @@ apache-maven-3.9.x-bin.zip
 C:\maven\apache-maven-3.9.9
 ```
 
+Clone Address-validator:
+```
+git clone https://github.com/julie882/Address-Validator.git 
+```
 
 Step 1 : Add dependency in the pom.xml
 ```
