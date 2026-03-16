@@ -1,0 +1,1 @@
+java -cp ".;target/address-validator-1.0.jar;adrs;$env:USERPROFILE\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.78\bcprov-jdk18on-1.78.jar" main
